@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ONG Jeunesse Numérique Cameroun</title>
+    <meta name="description" content="ONG camerounaise dédiée à la formation des jeunes aux métiers du numérique et à l'engagement communautaire.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ONG Jeunesse Numérique Cameroun</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#mission">Mission</a></li>
+            <li><a href="#activites">Activités</a></li>
+            <li><a href="#volontaire">Devenir volontaire</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- SECTION MISSION -->
+    <section id="mission">
+        <h2>Notre mission</h2>
+        <p>
+            Nous accompagnons les jeunes camerounais dans l’acquisition de compétences
+            numériques afin de favoriser l’employabilité, l’entrepreneuriat et
+            l’inclusion digitale.
+        </p>
+    </section>
+
+    <!-- SECTION ACTIVITÉS -->
+    <section id="activites">
+        <h2>Nos activités</h2>
+
+        <div class="cards">
+
+            <!-- 6 articles générés avec Emmet -->
+            <article>
+                <h3>Initiation au développement web</h3>
+                <img src="images/web.jpg" alt="Formation des jeunes au développement web">
+                <p>Formation aux bases du HTML, CSS et JavaScript.</p>
+            </article>
+
+            <article>
+                <h3>Marketing digital</h3>
+                <img src="images/marketing.jpg" alt="Atelier de marketing digital">
+                <p>Apprentissage des réseaux sociaux et de la publicité en ligne.</p>
+            </article>
+
+            <article>
+                <h3>Bureautique professionnelle</h3>
+                <img src="images/bureautique.jpg" alt="Formation en bureautique">
+                <p>Maîtrise de Word, Excel et PowerPoint.</p>
+            </article>
+
+            <article>
+                <h3>Graphisme</h3>
+                <img src="images/design.jpg" alt="Initiation au design graphique">
+                <p>Création d'affiches et supports visuels professionnels.</p>
+            </article>
+
+            <article>
+                <h3>Entrepreneuriat numérique</h3>
+                <img src="images/entrepreneuriat.jpg" alt="Atelier entrepreneuriat numérique">
+                <p>Accompagnement à la création de projets digitaux.</p>
+            </article>
+
+            <article>
+                <h3>Sensibilisation au numérique</h3>
+                <img src="images/sensibilisation.jpg" alt="Sensibilisation aux métiers du numérique">
+                <p>Conférences et échanges avec les jeunes.</p>
+            </article>
+
+        </div>
+
+        <button id="voirPlus">Voir plus d’activités</button>
+    </section>
+
+    <!-- SECTION FORMULAIRE -->
+    <section id="volontaire">
+        <h2>Devenir volontaire</h2>
+
+        <form method="POST">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="domaine">Domaine de compétence</label>
+            <select id="domaine" name="domaine" required>
+                <option value="">-- Choisir --</option>
+                <option value="web">Développement web</option>
+                <option value="marketing">Marketing digital</option>
+                <option value="design">Design graphique</option>
+                <option value="formation">Formation</option>
+            </select>
+
+            <label for="motivation">Motivation</label>
+            <textarea id="motivation" name="motivation" required></textarea>
+
+            <button type="submit">S’inscrire</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ONG Jeunesse Numérique Cameroun</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
